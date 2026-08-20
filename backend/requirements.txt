@@ -1,0 +1,23 @@
+fastapi[standard]>=0.115.0
+uvicorn[standard]
+sqlalchemy[asyncio]>=2.0
+asyncpg
+alembic
+minio
+httpx
+python-multipart
+--extra-index-url https://download.pytorch.org/whl/cpu
+transformers>=4.49.0
+torch>=2.1
+google-genai
+torchvision
+opencv-python-headless
+librosa
+soundfile
+reportlab
+pillow
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+
+reportlab==4.1.0

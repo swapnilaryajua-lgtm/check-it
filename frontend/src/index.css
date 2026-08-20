@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inverse-on-surface: #eff1f3;
+  --color-secondary: #006a6a;
+  --color-primary-fixed-dim: #b9c7e4;
+  --color-on-tertiary-container: #a87d00;
+  --color-on-background: #191c1e;
+  --color-surface-container-low: #f2f4f6;
+  --color-status-risk-high: #E11D48;
+  --color-background: #f7f9fb;
+  --color-on-secondary-container: #006e6e;
+  --color-on-secondary-fixed: #002020;
+  --color-inverse-surface: #2d3133;
+  --color-surface-variant: #e0e3e5;
+  --color-secondary-fixed-dim: #76d6d5;
+  --color-on-primary-fixed: #0d1c32;
+  --color-on-secondary: #ffffff;
+  --color-on-error: #ffffff;
+  --color-status-risk-low: #10B981;
+  --color-on-surface: #191c1e;
+  --color-on-secondary-fixed-variant: #004f4f;
+  --color-secondary-fixed: #93f2f2;
+  --color-on-surface-variant: #44474d;
+  --color-border-subtle: #E2E8F0;
+  --color-surface-bright: #f7f9fb;
+  --color-surface: #f7f9fb;
+  --color-outline: #75777e;
+  --color-ink-subtle: #64748B;
+  --color-secondary-container: #90efef;
+  --color-inverse-primary: #b9c7e4;
+  --color-surface-dim: #d8dadc;
+  --color-outline-variant: #c5c6cd;
+  --color-on-tertiary-fixed-variant: #5c4300;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed: #261a00;
+  --color-tertiary-container: #261a00;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e6e8ea;
+  --color-surface-deep: #0A192F;
+  --color-surface-tint: #515f78;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #0d1c32;
+  --color-error-container: #ffdad6;
+  --color-error: #ba1a1a;
+  --color-tertiary-fixed-dim: #fbbc00;
+  --color-tertiary-fixed: #ffdfa0;
+  --color-tertiary: #000000;
+  --color-on-primary-container: #76849f;
+  --color-surface-container-highest: #e0e3e5;
+  --color-surface-container: #eceef0;
+  --color-primary: #000000;
+  --color-primary-fixed: #d6e3ff;
+  --color-on-primary-fixed-variant: #39475f;
+
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  --spacing-margin-mobile: 16px;
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-lg: 32px;
+  --spacing-margin-desktop: 40px;
+  --spacing-container-max: 1280px;
+  --spacing-gutter: 24px;
+
+  --font-headline-lg-mobile: Hanken Grotesk;
+  --font-display: Hanken Grotesk;
+  --font-body-sm: Inter;
+  --font-body-lg: Inter;
+  --font-mono-data: Inter;
+  --font-headline-md: Hanken Grotesk;
+  --font-label-caps: Inter;
+  --font-body-md: Inter;
+  --font-headline-sm: Hanken Grotesk;
+  --font-headline-lg: Hanken Grotesk;
+}
+
+body { 
+    background-color: #F8FAFC; 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Material Icons specific fixes */
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24;
+}
+/* Custom Scrollbar for Bento Grid / General */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2); 
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(10, 25, 47, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* Animated Gradient Background */
+.bg-mesh {
+  background-color: #0A192F;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(225,39%,30%,0.4) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(339,49%,30%,0.4) 0, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(180,100%,20%,0.3) 0, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(240,100%,20%,0.3) 0, transparent 50%);
+  background-attachment: fixed;
+}
